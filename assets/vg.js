@@ -18,7 +18,7 @@
 
     // ─── TEMA ───────────────────────────────
     const saved = localStorage.getItem('vg-theme');
-    if (saved === 'light' || (!saved && window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches)) {
+    if (saved === 'light' || (!saved && window.matchMedia && false)) {
         html.classList.add('light');
     }
     toggle.addEventListener('click', () => {
